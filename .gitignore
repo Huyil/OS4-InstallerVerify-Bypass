@@ -1,0 +1,14 @@
+# build artifacts
+build/
+*.idsig
+*.iml
+
+# local toolchain / decompiled sources
+tools/
+re/
+apktool/
+*.apk.bak
+
+# secrets
+*.keystore
+*.jks
