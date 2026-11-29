@@ -1,4 +1,4 @@
-# NoInstallVerify — 关闭 MIUI/HyperOS 安装器的「频繁安装 → 风险验证」
+# OS4-InstallerVerify-Bypass — 关闭 HyperOS 4 安装器的「频繁安装 → 风险验证」
 
 `com.miui.packageinstaller`（应用包管理组件）在同一个安装器应用 24 小时内安装次数达到阈值时，
 会弹出「风险验证」弹窗拦截安装：
@@ -27,8 +27,8 @@ InstallPrepareAlertActivity.e1()
 
 ## 安装
 
-1. 安装 `dist/NoInstallVerify.apk`
-2. 打开 LSPosed 管理器 → 模块 → 启用「安装校验绕过」
+1. 安装 `dist/OS4-InstallerVerify-Bypass.apk`
+2. 打开 LSPosed 管理器 → 模块 → 启用「OS4 安装校验绕过」
 3. 作用域勾选 **应用包管理组件**（`com.miui.packageinstaller`）
 4. 无需重启；重新从浏览器/文件管理器点 APK 安装即可
 
@@ -50,7 +50,7 @@ InstallPrepareAlertActivity.e1()
 ./build.sh
 ```
 
-产物为 `NoInstallVerify.apk`，签名使用本地 debug keystore（自用，未上架）。
+产物为 `OS4-InstallerVerify-Bypass.apk`，签名使用本地 debug keystore（自用，未上架）。
 
 ## 回退
 

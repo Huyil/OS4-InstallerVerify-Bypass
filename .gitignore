@@ -14,4 +14,5 @@ apktool/
 *.jks
 
 # root-level build output
-NoInstallVerify.apk
+*.apk
+!dist/*.apk

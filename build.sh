@@ -29,7 +29,8 @@ if [ ! -f debug.keystore ]; then
   cp ../adblock/debug.keystore debug.keystore
 fi
 apksigner sign --ks debug.keystore --ks-pass pass:android --key-pass pass:android \
-          --out NoInstallVerify.apk build/app-unsigned.apk
+          --out OS4-InstallerVerify-Bypass.apk build/app-unsigned.apk
 
-apksigner verify NoInstallVerify.apk && echo "OK NoInstallVerify.apk $(du -h NoInstallVerify.apk | cut -f1)"
-aapt dump badging NoInstallVerify.apk | grep -E 'package:|application-label'
+apksigner verify OS4-InstallerVerify-Bypass.apk \
+  && echo "OK OS4-InstallerVerify-Bypass.apk $(du -h OS4-InstallerVerify-Bypass.apk | cut -f1)"
+aapt dump badging OS4-InstallerVerify-Bypass.apk | grep -E 'package:|application-label'

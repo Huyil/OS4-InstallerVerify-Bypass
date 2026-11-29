@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">安装校验绕过</string>
-    <string name="desc">禁用 MIUI/HyperOS 安装器的「频繁安装应用 → 风险验证」（只作用于应用包管理组件）</string>
+    <string name="app_name">OS4 安装校验绕过</string>
+    <string name="desc">禁用 HyperOS 4（OS4）安装器的「频繁安装应用 → 风险验证」（只作用于应用包管理组件）</string>
 
     <string-array name="xposed_scope">
         <item>com.miui.packageinstaller</item>
