@@ -12,3 +12,6 @@ apktool/
 # secrets
 *.keystore
 *.jks
+
+# root-level build output
+NoInstallVerify.apk
